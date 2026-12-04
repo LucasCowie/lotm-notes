@@ -1,0 +1,644 @@
+---
+tags: [lotm-wiki, lotm/index]
+updated: 2026-10-11
+---
+# Characters (index)
+
+583 articles. Linked notes are fact sheets in this vault; plain links go to the live wiki page.
+Back to [[LOTM Wiki Map]].
+
+
+## A
+- [Aaron Ceres](https://lordofthemysteries.fandom.com/wiki/Aaron_Ceres) — Ordinary People
+- [Ace Snake](https://lordofthemysteries.fandom.com/wiki/Ace_Snake) — Tyrant · Saint
+- [Ademisaul](https://lordofthemysteries.fandom.com/wiki/Ademisaul) — Wheel of Fortune · Low Sequence
+- [Agalito](https://lordofthemysteries.fandom.com/wiki/Agalito) — Abyss
+- [Agrippina](https://lordofthemysteries.fandom.com/wiki/Agrippina) — Mother · Saint
+- [Aguesid Negan](https://lordofthemysteries.fandom.com/wiki/Aguesid_Negan) — Ordinary People
+- [Aiflor](https://lordofthemysteries.fandom.com/wiki/Aiflor) — Visionary · Mid Sequence
+- [Ait](https://lordofthemysteries.fandom.com/wiki/Ait) — Twilight Giant · Low Sequence
+- [Aiur Harson](https://lordofthemysteries.fandom.com/wiki/Aiur_Harson) — Darkness · Low Sequence
+- [Aiur Moria](https://lordofthemysteries.fandom.com/wiki/Aiur_Moria)
+- [Albus Medici](https://lordofthemysteries.fandom.com/wiki/Albus_Medici) — Red Priest · Mid Sequence
+- [Alexis](https://lordofthemysteries.fandom.com/wiki/Alexis) — Moon · Saint
+- [Alfred Hall](https://lordofthemysteries.fandom.com/wiki/Alfred_Hall) — Justiciar · Mid Sequence
+- [Alger Wilson](https://lordofthemysteries.fandom.com/wiki/Alger_Wilson) — Hanged Man, Tyrant · Angel
+- [Alice Moretti](https://lordofthemysteries.fandom.com/wiki/Alice_Moretti) — Ordinary People
+- [Alicia Tamara](https://lordofthemysteries.fandom.com/wiki/Alicia_Tamara) — Black Emperor
+- [Alternate World Queen](https://lordofthemysteries.fandom.com/wiki/Alternate_World_Queen) — Door, Moon · Angel
+- [Alzuhod](https://lordofthemysteries.fandom.com/wiki/Alzuhod) — Visionary · Angel
+- [Amandina](https://lordofthemysteries.fandom.com/wiki/Amandina) — Darkness · Mid Sequence
+- [Amon](https://lordofthemysteries.fandom.com/wiki/Amon) — Door, Error, Eternal Aeon · Angel
+- [Amyrius Rieveldt](https://lordofthemysteries.fandom.com/wiki/Amyrius_Rieveldt) — Justiciar · Saint
+- [Anderson Hood](https://lordofthemysteries.fandom.com/wiki/Anderson_Hood) — Red Priest · Saint
+- [Andy Haydn](https://lordofthemysteries.fandom.com/wiki/Andy_Haydn) — Justiciar · Mid Sequence
+- [Angelica Barrehart](https://lordofthemysteries.fandom.com/wiki/Angelica_Barrehart) — Ordinary People
+- [Angoulême de François](https://lordofthemysteries.fandom.com/wiki/Angoul%C3%AAme_de_Fran%C3%A7ois) — Sun · Saint
+- [Animal Trainer](https://lordofthemysteries.fandom.com/wiki/Animal_Trainer) — Ordinary People
+- [Ankewelt](https://lordofthemysteries.fandom.com/wiki/Ankewelt) — Paragon, Visionary, White Tower · Angel
+- [Anna Wayne](https://lordofthemysteries.fandom.com/wiki/Anna_Wayne) — Ordinary People
+- [Annette Sanson](https://lordofthemysteries.fandom.com/wiki/Annette_Sanson) — Eternal Aeon · Mid Sequence
+- [Annie](https://lordofthemysteries.fandom.com/wiki/Annie) — Ordinary People
+- [Anthony Reid](https://lordofthemysteries.fandom.com/wiki/Anthony_Reid) — Visionary · Saint
+- [Anthony Stevenson](https://lordofthemysteries.fandom.com/wiki/Anthony_Stevenson) — Darkness · Saint
+- [Antigonus](https://lordofthemysteries.fandom.com/wiki/Antigonus) — Fool · Angel
+- [Antoine](https://lordofthemysteries.fandom.com/wiki/Antoine) — Twilight Giant · Mid Sequence
+- [Antoine (Secret Order)](https://lordofthemysteries.fandom.com/wiki/Antoine_(Secret_Order)) — Fool
+- [Apollo](https://lordofthemysteries.fandom.com/wiki/Apollo) — Sun · Mid Sequence
+- [Argos](https://lordofthemysteries.fandom.com/wiki/Argos) — Moon · Mid Sequence
+- [Arianna](https://lordofthemysteries.fandom.com/wiki/Arianna) — Darkness · Angel
+- [Ariehogg](https://lordofthemysteries.fandom.com/wiki/Ariehogg) — Visionary · Angel
+- [Associate Professor](https://lordofthemysteries.fandom.com/wiki/Associate_Professor) — Hermit · Mid Sequence
+- [Atur Sanson](https://lordofthemysteries.fandom.com/wiki/Atur_Sanson) — Eternal Aeon · Mid Sequence
+- [Audrey Hall](https://lordofthemysteries.fandom.com/wiki/Audrey_Hall) — Visionary · Angel
+- [Auernia](https://lordofthemysteries.fandom.com/wiki/Auernia) — Demoness, Moon · Angel
+- [Augustus](https://lordofthemysteries.fandom.com/wiki/Augustus) — Justiciar · Angel
+- [Aulisa](https://lordofthemysteries.fandom.com/wiki/Aulisa) — Door · Low Sequence
+- [Aurore Lee](https://lordofthemysteries.fandom.com/wiki/Aurore_Lee) — Eternal Aeon, Hermit · Mid Sequence
+- [Ava Lizier](https://lordofthemysteries.fandom.com/wiki/Ava_Lizier) — Ordinary People
+- [Awatoma Einhorn](https://lordofthemysteries.fandom.com/wiki/Awatoma_Einhorn) — Red Priest · Angel
+- [Azik Eggers](https://lordofthemysteries.fandom.com/wiki/Azik_Eggers) — Death · Angel
+
+## B
+- [Bainar](https://lordofthemysteries.fandom.com/wiki/Bainar) — Tail-Devourer · Mid Sequence
+- [Bakerland Jean Madan](https://lordofthemysteries.fandom.com/wiki/Bakerland_Jean_Madan) — Red Priest · Mid Sequence
+- [Bard](https://lordofthemysteries.fandom.com/wiki/Bard) — Error · Mid Sequence
+- [Baron Gramir](https://lordofthemysteries.fandom.com/wiki/Baron_Gramir) — Ordinary People
+- [Barranca](https://lordofthemysteries.fandom.com/wiki/Barranca) — Chained · Angel
+- [Barton](https://lordofthemysteries.fandom.com/wiki/Barton) — Ordinary People
+- [Basil](https://lordofthemysteries.fandom.com/wiki/Basil) — Abyss · Mid Sequence
+- [Batna Comté](https://lordofthemysteries.fandom.com/wiki/Batna_Comt%C3%A9) — Low Sequence
+- [Baynfel](https://lordofthemysteries.fandom.com/wiki/Baynfel) — Hanged Man
+- [Beatrice Incourt](https://lordofthemysteries.fandom.com/wiki/Beatrice_Incourt) — Patriarch · Mid Sequence
+- [Belize](https://lordofthemysteries.fandom.com/wiki/Belize) — Justiciar · Mid Sequence
+- [Bella](https://lordofthemysteries.fandom.com/wiki/Bella) — Paragon · Mid Sequence
+- [Benson Moretti](https://lordofthemysteries.fandom.com/wiki/Benson_Moretti) — Black Emperor · Low Sequence
+- [Berg](https://lordofthemysteries.fandom.com/wiki/Berg) — White Tower · Mid Sequence
+- [Bernadette Gustav](https://lordofthemysteries.fandom.com/wiki/Bernadette_Gustav) — Hermit · Angel
+- [Bethel Abraham](https://lordofthemysteries.fandom.com/wiki/Bethel_Abraham) — Door
+- [Biles](https://lordofthemysteries.fandom.com/wiki/Biles) — Tyrant · Low Sequence
+- [Bilt Brando](https://lordofthemysteries.fandom.com/wiki/Bilt_Brando) — Unknown · Mid Sequence
+- [Bird Mustang](https://lordofthemysteries.fandom.com/wiki/Bird_Mustang) — Black Emperor · Mid Sequence
+- [Black Snake](https://lordofthemysteries.fandom.com/wiki/Black_Snake) — Unknown
+- [Blackthorn Security Company/List of Members](https://lordofthemysteries.fandom.com/wiki/Blackthorn_Security_Company/List_of_Members)
+- [Bladel](https://lordofthemysteries.fandom.com/wiki/Bladel) — Twilight Giant · Angel
+- [Bliss Sanson](https://lordofthemysteries.fandom.com/wiki/Bliss_Sanson) — Eternal Aeon · Mid Sequence
+- [Bogda Jones](https://lordofthemysteries.fandom.com/wiki/Bogda_Jones) — Ordinary People
+- [Borgia](https://lordofthemysteries.fandom.com/wiki/Borgia) — Darkness · Low Sequence
+- [Bornova Gustav](https://lordofthemysteries.fandom.com/wiki/Bornova_Gustav) — Paragon · Angel
+- [Botis](https://lordofthemysteries.fandom.com/wiki/Botis) — Door · Saint
+- [Bouvard Pont-Péro](https://lordofthemysteries.fandom.com/wiki/Bouvard_Pont-P%C3%A9ro) — Eternal Aeon · Mid Sequence
+- [Bowen](https://lordofthemysteries.fandom.com/wiki/Bowen) — Unknown · Low Sequence
+- [Bram Andariel](https://lordofthemysteries.fandom.com/wiki/Bram_Andariel) — Abyss · Mid Sequence
+- [Bredt](https://lordofthemysteries.fandom.com/wiki/Bredt) — Ordinary People
+- [Breeder Master](https://lordofthemysteries.fandom.com/wiki/Breeder_Master) — Mother · Mid Sequence
+- [Brignais](https://lordofthemysteries.fandom.com/wiki/Brignais) — White Tower · Low Sequence
+- [Brody](https://lordofthemysteries.fandom.com/wiki/Brody)
+- [Browns Sauron](https://lordofthemysteries.fandom.com/wiki/Browns_Sauron) — Demoness · Mid Sequence
+- [Bulatov Ivan](https://lordofthemysteries.fandom.com/wiki/Bulatov_Ivan) — Saint
+- [Burman](https://lordofthemysteries.fandom.com/wiki/Burman) — Death, Hermit · Mid Sequence
+- [Béost](https://lordofthemysteries.fandom.com/wiki/B%C3%A9ost) — Chaos Primogenitor · Mid Sequence
+
+## C
+- [Caitlyn Hall](https://lordofthemysteries.fandom.com/wiki/Caitlyn_Hall) — Ordinary People
+- [Cali](https://lordofthemysteries.fandom.com/wiki/Cali) — Chained · Mid Sequence
+- [Camus Castiya](https://lordofthemysteries.fandom.com/wiki/Camus_Castiya) — Justiciar · Mid Sequence
+- [Capim](https://lordofthemysteries.fandom.com/wiki/Capim) — Ordinary People
+- [Carnot](https://lordofthemysteries.fandom.com/wiki/Carnot) — Ordinary People
+- [Cassandra](https://lordofthemysteries.fandom.com/wiki/Cassandra)
+- [Castina](https://lordofthemysteries.fandom.com/wiki/Castina) — Chaos Primogenitor · Mid Sequence
+- [Castiya](https://lordofthemysteries.fandom.com/wiki/Castiya) — Justiciar · Angel
+- [Cathy](https://lordofthemysteries.fandom.com/wiki/Cathy) — Chaos Primogenitor · Mid Sequence
+- [Cattleya](https://lordofthemysteries.fandom.com/wiki/Cattleya) — Hermit · Angel
+- [Celeste](https://lordofthemysteries.fandom.com/wiki/Celeste) — Demoness · Mid Sequence
+- [Celt](https://lordofthemysteries.fandom.com/wiki/Celt) — Justiciar · Saint
+- [Cesare Francis](https://lordofthemysteries.fandom.com/wiki/Cesare_Francis) — Ordinary People
+- [Chained God](https://lordofthemysteries.fandom.com/wiki/Chained_God) — Chained, Hermit
+- [Charlie Collent](https://lordofthemysteries.fandom.com/wiki/Charlie_Collent) — Ordinary People
+- [Charlotte Calvino](https://lordofthemysteries.fandom.com/wiki/Charlotte_Calvino) — Patriarch · Mid Sequence
+- [Chasel Sávio](https://lordofthemysteries.fandom.com/wiki/Chasel_S%C3%A1vio)
+- [Chen Tu](https://lordofthemysteries.fandom.com/wiki/Chen_Tu) — Mid Sequence
+- [Chogo](https://lordofthemysteries.fandom.com/wiki/Chogo) — Tyrant · Mid Sequence
+- [Christo](https://lordofthemysteries.fandom.com/wiki/Christo) — Moon · Low Sequence
+- [Ciel Gustav](https://lordofthemysteries.fandom.com/wiki/Ciel_Gustav) — Paragon · Low Sequence
+- [Cielf June](https://lordofthemysteries.fandom.com/wiki/Cielf_June) — Paragon · Mid Sequence
+- [Clarice](https://lordofthemysteries.fandom.com/wiki/Clarice) — Demoness · Saint
+- [Class Khizi](https://lordofthemysteries.fandom.com/wiki/Class_Khizi) — Unknown
+- [Claude](https://lordofthemysteries.fandom.com/wiki/Claude) — Paragon · Saint
+- [Cleves](https://lordofthemysteries.fandom.com/wiki/Cleves)
+- [Clémence Athana](https://lordofthemysteries.fandom.com/wiki/Cl%C3%A9mence_Athana) — Condenser, Visionary · Saint
+- [Cohinem](https://lordofthemysteries.fandom.com/wiki/Cohinem) — Tyrant, Wheel of Fortune · Angel
+- [Colin Iliad](https://lordofthemysteries.fandom.com/wiki/Colin_Iliad) — Twilight Giant · Saint
+- [Condensed Matter](https://lordofthemysteries.fandom.com/wiki/Condensed_Matter) — Hermit · Mid Sequence
+- [Connors Viktor](https://lordofthemysteries.fandom.com/wiki/Connors_Viktor)
+- [Constace Sanson](https://lordofthemysteries.fandom.com/wiki/Constace_Sanson) — Eternal Aeon · Mid Sequence
+- [Cordoba Roye](https://lordofthemysteries.fandom.com/wiki/Cordoba_Roye)
+- [Corina Berg](https://lordofthemysteries.fandom.com/wiki/Corina_Berg)
+- [Cosmi Odora](https://lordofthemysteries.fandom.com/wiki/Cosmi_Odora) — Moon · Mid Sequence
+- [Crestet Cesimir](https://lordofthemysteries.fandom.com/wiki/Crestet_Cesimir) — Darkness · Saint
+- [Cuttlefish That Loves Diving](https://lordofthemysteries.fandom.com/wiki/Cuttlefish_That_Loves_Diving)
+- [Cynthia](https://lordofthemysteries.fandom.com/wiki/Cynthia) — Ordinary People
+
+## D
+- [Dabomachie](https://lordofthemysteries.fandom.com/wiki/Dabomachie) — Darkness, Twilight Giant · Angel
+- [Daisy](https://lordofthemysteries.fandom.com/wiki/Daisy) — Ordinary People
+- [Dalberro](https://lordofthemysteries.fandom.com/wiki/Dalberro) — Second Law · Mid Sequence
+- [Daly Simone](https://lordofthemysteries.fandom.com/wiki/Daly_Simone) — Death · Mid Sequence
+- [Danitz Dubois](https://lordofthemysteries.fandom.com/wiki/Danitz_Dubois) — Red Priest · Saint
+- [Daoism/List of Members](https://lordofthemysteries.fandom.com/wiki/Daoism/List_of_Members)
+- [Darc Regence](https://lordofthemysteries.fandom.com/wiki/Darc_Regence) — Twilight Giant · Low Sequence
+- [Darkwill](https://lordofthemysteries.fandom.com/wiki/Darkwill) — Moon · Low Sequence
+- [Davy Raymond](https://lordofthemysteries.fandom.com/wiki/Davy_Raymond) — Darkness · Mid Sequence
+- [Daxter Guderian](https://lordofthemysteries.fandom.com/wiki/Daxter_Guderian) — Visionary · Low Sequence
+- [Demon of Slaughter](https://lordofthemysteries.fandom.com/wiki/Demon_of_Slaughter) — Abyss, Red Priest · Angel
+- [Demon of the Hidden](https://lordofthemysteries.fandom.com/wiki/Demon_of_the_Hidden) — Abyss, Hermit · Angel
+- [Demoness of Blue](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Blue) — Demoness · Angel
+- [Demoness of Brown](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Brown) — Demoness · Saint
+- [Demoness of Gold](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Gold) — Demoness · Saint
+- [Demoness of Green](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Green) — Demoness · Saint
+- [Demoness of Orange](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Orange) — Demoness · Saint
+- [Demoness of Purple](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Purple) — Demoness · Angel
+- [Demoness of Scarlet](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Scarlet) — Demoness · Saint
+- [Demoness of Silver](https://lordofthemysteries.fandom.com/wiki/Demoness_of_Silver) — Demoness · Saint
+- [Denton](https://lordofthemysteries.fandom.com/wiki/Denton) — Ordinary People
+- [Derrick Berg](https://lordofthemysteries.fandom.com/wiki/Derrick_Berg) — Sun · Angel
+- [Devajo Andariel](https://lordofthemysteries.fandom.com/wiki/Devajo_Andariel) — Abyss · Mid Sequence
+- [Devil Dog](https://lordofthemysteries.fandom.com/wiki/Devil_Dog) — Abyss · Mid Sequence
+- [Diest](https://lordofthemysteries.fandom.com/wiki/Diest) — Red Priest · Angel
+- [Dlink Augustus](https://lordofthemysteries.fandom.com/wiki/Dlink_Augustus) — Justiciar · Angel
+- [Doll Messenger](https://lordofthemysteries.fandom.com/wiki/Doll_Messenger)
+- [Donna](https://lordofthemysteries.fandom.com/wiki/Donna) — Ordinary People
+- [Doragu Gale](https://lordofthemysteries.fandom.com/wiki/Doragu_Gale) — Ordinary People
+- [Dorian Gray Abraham](https://lordofthemysteries.fandom.com/wiki/Dorian_Gray_Abraham) — Door · Mid Sequence
+- [Dunn Smith](https://lordofthemysteries.fandom.com/wiki/Dunn_Smith) — Darkness · Mid Sequence
+
+## E
+- [Earl Hall](https://lordofthemysteries.fandom.com/wiki/Earl_Hall) — Ordinary People
+- [Ed Sheeran](https://lordofthemysteries.fandom.com/wiki/Ed_Sheeran) — Ordinary People
+- [Edefana](https://lordofthemysteries.fandom.com/wiki/Edefana) — Visionary · Angel
+- [Edessak Augustus](https://lordofthemysteries.fandom.com/wiki/Edessak_Augustus) — Ordinary People
+- [Edmonton](https://lordofthemysteries.fandom.com/wiki/Edmonton) — Unknown · Mid Sequence
+- [Edwards](https://lordofthemysteries.fandom.com/wiki/Edwards)
+- [Edwina Edwards](https://lordofthemysteries.fandom.com/wiki/Edwina_Edwards) — White Tower · Saint
+- [Egor Einhorn](https://lordofthemysteries.fandom.com/wiki/Egor_Einhorn) — Red Priest · Saint
+- [Einhorn](https://lordofthemysteries.fandom.com/wiki/Einhorn) — Red Priest · Angel
+- [Elektra](https://lordofthemysteries.fandom.com/wiki/Elektra) — Unknown · Mid Sequence
+- [Elizabeth](https://lordofthemysteries.fandom.com/wiki/Elizabeth) — Ordinary People
+- [Elland Kag](https://lordofthemysteries.fandom.com/wiki/Elland_Kag) — Justiciar · Low Sequence
+- [Elliott Vickroy](https://lordofthemysteries.fandom.com/wiki/Elliott_Vickroy) — Ordinary People
+- [Elodie](https://lordofthemysteries.fandom.com/wiki/Elodie) — Ordinary People
+- [Elros Einhorn](https://lordofthemysteries.fandom.com/wiki/Elros_Einhorn) — Red Priest · Mid Sequence
+- [Emlyn White](https://lordofthemysteries.fandom.com/wiki/Emlyn_White) — Moon · Angel
+- [Enzo](https://lordofthemysteries.fandom.com/wiki/Enzo) — Wheel of Fortune · Mid Sequence
+- [Eric](https://lordofthemysteries.fandom.com/wiki/Eric) — Darkness · Mid Sequence
+- [Ernes Boyar](https://lordofthemysteries.fandom.com/wiki/Ernes_Boyar) — Moon · Mid Sequence
+- [Escalante Oseleka](https://lordofthemysteries.fandom.com/wiki/Escalante_Oseleka) — Visionary · Low Sequence
+
+## F
+- [Fabian](https://lordofthemysteries.fandom.com/wiki/Fabian) — Ordinary People
+- [Fan Estin](https://lordofthemysteries.fandom.com/wiki/Fan_Estin)
+- [Fernandez Oro](https://lordofthemysteries.fandom.com/wiki/Fernandez_Oro) — Condenser · Mid Sequence
+- [Fertility Order/List of Members](https://lordofthemysteries.fandom.com/wiki/Fertility_Order/List_of_Members)
+- [Fisheries Guild/List of Members](https://lordofthemysteries.fandom.com/wiki/Fisheries_Guild/List_of_Members)
+- [Flameng](https://lordofthemysteries.fandom.com/wiki/Flameng) — Ordinary People
+- [Flight Ken](https://lordofthemysteries.fandom.com/wiki/Flight_Ken) — Chained · Low Sequence
+- [Flora Jacob](https://lordofthemysteries.fandom.com/wiki/Flora_Jacob) — Error · Saint
+- [Floren Sauron](https://lordofthemysteries.fandom.com/wiki/Floren_Sauron) — Red Priest · Saint
+- [Fors Wall](https://lordofthemysteries.fandom.com/wiki/Fors_Wall) — Door · Angel
+- [Framis Cage](https://lordofthemysteries.fandom.com/wiki/Framis_Cage) — Ordinary People
+- [Franca Roland](https://lordofthemysteries.fandom.com/wiki/Franca_Roland) — Demoness · Angel
+- [Frank Lee](https://lordofthemysteries.fandom.com/wiki/Frank_Lee) — Mother · Mid Sequence
+- [Frunziar Edward](https://lordofthemysteries.fandom.com/wiki/Frunziar_Edward) — Justiciar · Mid Sequence
+- [Frye](https://lordofthemysteries.fandom.com/wiki/Frye) — Death · Mid Sequence
+- [Funkel](https://lordofthemysteries.fandom.com/wiki/Funkel)
+
+## G
+- [Gaard II](https://lordofthemysteries.fandom.com/wiki/Gaard_II) — Tyrant · Angel
+- [Gabriel](https://lordofthemysteries.fandom.com/wiki/Gabriel) — Ordinary People
+- [Galis Kevin](https://lordofthemysteries.fandom.com/wiki/Galis_Kevin) — Moon · Mid Sequence
+- [Gandalf](https://lordofthemysteries.fandom.com/wiki/Gandalf) — Twilight Giant · Saint
+- [Gardner Martin](https://lordofthemysteries.fandom.com/wiki/Gardner_Martin) — Red Priest · Mid Sequence
+- [Gawain](https://lordofthemysteries.fandom.com/wiki/Gawain) — Ordinary People
+- [George Augustus III](https://lordofthemysteries.fandom.com/wiki/George_Augustus_III) — Black Emperor · Angel
+- [Georgina Augustus](https://lordofthemysteries.fandom.com/wiki/Georgina_Augustus) — Justiciar · Saint
+- [Giant](https://lordofthemysteries.fandom.com/wiki/Giant) — Hanged Man · Mid Sequence
+- [Glacis](https://lordofthemysteries.fandom.com/wiki/Glacis) — Ordinary People
+- [Glaint](https://lordofthemysteries.fandom.com/wiki/Glaint) — Moon · Low Sequence
+- [God of Desire](https://lordofthemysteries.fandom.com/wiki/God_of_Desire) — Abyss, Chained · Angel
+- [God of Destruction](https://lordofthemysteries.fandom.com/wiki/God_of_Destruction) — Demoness, Red Priest · Angel
+- [God of Edicts](https://lordofthemysteries.fandom.com/wiki/God_of_Edicts) — Black Emperor, Justiciar · Angel
+- [God of Illusions](https://lordofthemysteries.fandom.com/wiki/God_of_Illusions) — Hermit, Tyrant · Angel
+- [God of Knowledge and Wisdom](https://lordofthemysteries.fandom.com/wiki/God_of_Knowledge_and_Wisdom) — White Tower · Angel
+- [God of Luck](https://lordofthemysteries.fandom.com/wiki/God_of_Luck) — Wheel of Fortune · Angel
+- [God of Souls](https://lordofthemysteries.fandom.com/wiki/God_of_Souls) — Death, Justiciar · Angel
+- [God of War](https://lordofthemysteries.fandom.com/wiki/God_of_War) — Red Priest, Twilight Giant · Angel
+- [Goddess of Curses](https://lordofthemysteries.fandom.com/wiki/Goddess_of_Curses) — Chained, Demoness · Angel
+- [Goddess of Life](https://lordofthemysteries.fandom.com/wiki/Goddess_of_Life) — Moon, Mother · Angel
+- [Goddess of Reincarnation](https://lordofthemysteries.fandom.com/wiki/Goddess_of_Reincarnation) — Death, Mother, Wheel of Fortune · Angel
+- [Goddess of Succubi](https://lordofthemysteries.fandom.com/wiki/Goddess_of_Succubi) — Abyss, Demoness · Angel
+- [Gonlun](https://lordofthemysteries.fandom.com/wiki/Gonlun) — Twilight Giant · Mid Sequence
+- [Gray](https://lordofthemysteries.fandom.com/wiki/Gray) — Ordinary People
+- [Grimm](https://lordofthemysteries.fandom.com/wiki/Grimm) — Unknown
+- [Groselle](https://lordofthemysteries.fandom.com/wiki/Groselle) — Twilight Giant · Mid Sequence
+- [Grove Augustus](https://lordofthemysteries.fandom.com/wiki/Grove_Augustus) — Justiciar · Saint
+- [Guei](https://lordofthemysteries.fandom.com/wiki/Guei) — White Tower · Mid Sequence
+- [Guillaume Bénet](https://lordofthemysteries.fandom.com/wiki/Guillaume_B%C3%A9net) — Eternal Aeon · Mid Sequence
+- [Gusain](https://lordofthemysteries.fandom.com/wiki/Gusain) — Chaos Primogenitor, Red Priest · Saint
+
+## H
+- [Haiter](https://lordofthemysteries.fandom.com/wiki/Haiter) — Death · Angel
+- [Hamilton](https://lordofthemysteries.fandom.com/wiki/Hamilton) — Tyrant · Low Sequence
+- [Hanass Vincent](https://lordofthemysteries.fandom.com/wiki/Hanass_Vincent) — Hanged Man · Low Sequence
+- [Haoli Lineage/List of Members](https://lordofthemysteries.fandom.com/wiki/Haoli_Lineage/List_of_Members)
+- [Haoli Sect Master](https://lordofthemysteries.fandom.com/wiki/Haoli_Sect_Master) — Darkness, Death, Twilight Giant
+- [Harman](https://lordofthemysteries.fandom.com/wiki/Harman) — Chaos Primogenitor · Mid Sequence
+- [Harras](https://lordofthemysteries.fandom.com/wiki/Harras) — Justiciar · Mid Sequence
+- [Harrison](https://lordofthemysteries.fandom.com/wiki/Harrison) — Error · Mid Sequence
+- [Hart](https://lordofthemysteries.fandom.com/wiki/Hart) — Chaos Primogenitor · Saint
+- [Havre](https://lordofthemysteries.fandom.com/wiki/Havre) — Tyrant · Low Sequence
+- [Hawick](https://lordofthemysteries.fandom.com/wiki/Hawick) — Death, Twilight Giant · Saint
+- [Hazel Macht](https://lordofthemysteries.fandom.com/wiki/Hazel_Macht) — Error · Mid Sequence
+- [Headmaster](https://lordofthemysteries.fandom.com/wiki/Headmaster) — Moon · Mid Sequence
+- [Heath Doyle](https://lordofthemysteries.fandom.com/wiki/Heath_Doyle) — Hanged Man · Mid Sequence
+- [Hedsey](https://lordofthemysteries.fandom.com/wiki/Hedsey) — Patriarch · Low Sequence
+- [Hela](https://lordofthemysteries.fandom.com/wiki/Hela) — Darkness, Death · Saint
+- [Helene](https://lordofthemysteries.fandom.com/wiki/Helene) — Red Priest · Mid Sequence
+- [Hendry](https://lordofthemysteries.fandom.com/wiki/Hendry) — Hermit · Mid Sequence
+- [Henry Augustus I](https://lordofthemysteries.fandom.com/wiki/Henry_Augustus_I)
+- [Hermes](https://lordofthemysteries.fandom.com/wiki/Hermes) — Visionary · Angel
+- [Hibbert Hall](https://lordofthemysteries.fandom.com/wiki/Hibbert_Hall) — Ordinary People
+- [Higdon](https://lordofthemysteries.fandom.com/wiki/Higdon) — Second Law · Saint
+- [Hilarion](https://lordofthemysteries.fandom.com/wiki/Hilarion)
+- [Hilbert Alucard](https://lordofthemysteries.fandom.com/wiki/Hilbert_Alucard) — Visionary · Mid Sequence
+- [Hisoka](https://lordofthemysteries.fandom.com/wiki/Hisoka) — Abyss, Chained · Mid Sequence
+- [Holle Sassen](https://lordofthemysteries.fandom.com/wiki/Holle_Sassen) — Unknown · Mid Sequence
+- [Holy Monk](https://lordofthemysteries.fandom.com/wiki/Holy_Monk) — Wheel of Fortune
+- [Hood Eugen](https://lordofthemysteries.fandom.com/wiki/Hood_Eugen) — Visionary · Mid Sequence
+- [Horamick Haydn](https://lordofthemysteries.fandom.com/wiki/Horamick_Haydn) — Paragon · Saint
+- [Howl Constantine](https://lordofthemysteries.fandom.com/wiki/Howl_Constantine) — Tyrant · Mid Sequence
+- [Hugues Artois](https://lordofthemysteries.fandom.com/wiki/Hugues_Artois) — Ordinary People
+- [Hvin Rambis](https://lordofthemysteries.fandom.com/wiki/Hvin_Rambis) — Visionary · Saint
+- [Héloise](https://lordofthemysteries.fandom.com/wiki/H%C3%A9loise) — Eternal Edict · Saint
+
+## I
+- [I Know Someone](https://lordofthemysteries.fandom.com/wiki/I_Know_Someone) — Visionary · Mid Sequence
+- [Ian Wright](https://lordofthemysteries.fandom.com/wiki/Ian_Wright) — Ordinary People
+- [Iesus](https://lordofthemysteries.fandom.com/wiki/Iesus)
+- [Ikanser Bernard](https://lordofthemysteries.fandom.com/wiki/Ikanser_Bernard) — Paragon · Mid Sequence
+- [Ilya](https://lordofthemysteries.fandom.com/wiki/Ilya) — Darkness · Saint
+- [Imre](https://lordofthemysteries.fandom.com/wiki/Imre) — Sun · Mid Sequence
+- [Ince Zangwill](https://lordofthemysteries.fandom.com/wiki/Ince_Zangwill) — Darkness, Death · Saint
+- [Inquisition/List of Members](https://lordofthemysteries.fandom.com/wiki/Inquisition/List_of_Members)
+- [Isengard Stanton](https://lordofthemysteries.fandom.com/wiki/Isengard_Stanton) — White Tower · Mid Sequence
+- [Isotope](https://lordofthemysteries.fandom.com/wiki/Isotope) — Hermit · Mid Sequence
+- [Ive](https://lordofthemysteries.fandom.com/wiki/Ive) — Patriarch · Low Sequence
+- [Iveljsta Eggers](https://lordofthemysteries.fandom.com/wiki/Iveljsta_Eggers) — Chained · Mid Sequence
+
+## J
+- [Jack](https://lordofthemysteries.fandom.com/wiki/Jack) — Ordinary People
+- [Jack Walton](https://lordofthemysteries.fandom.com/wiki/Jack_Walton) — Paragon · Saint
+- [Jacob](https://lordofthemysteries.fandom.com/wiki/Jacob) — Error · Angel
+- [Jahn Kottman](https://lordofthemysteries.fandom.com/wiki/Jahn_Kottman) — Tyrant · Saint
+- [Jasmine](https://lordofthemysteries.fandom.com/wiki/Jasmine) — Ordinary People
+- [Jason](https://lordofthemysteries.fandom.com/wiki/Jason) — Chained · Mid Sequence
+- [Jason Beria](https://lordofthemysteries.fandom.com/wiki/Jason_Beria) — Abyss · Mid Sequence
+- [Jebus Lata](https://lordofthemysteries.fandom.com/wiki/Jebus_Lata) — Chaos Mist · Mid Sequence
+- [Jenna](https://lordofthemysteries.fandom.com/wiki/Jenna) — Demoness · Saint
+- [Jevington Augustus](https://lordofthemysteries.fandom.com/wiki/Jevington_Augustus)
+- [Joanna](https://lordofthemysteries.fandom.com/wiki/Joanna) — Ordinary People
+- [Jodeson](https://lordofthemysteries.fandom.com/wiki/Jodeson) — Error · Mid Sequence
+- [Joyce Meyer](https://lordofthemysteries.fandom.com/wiki/Joyce_Meyer) — Ordinary People
+- [Juan Oro](https://lordofthemysteries.fandom.com/wiki/Juan_Oro) — Condenser · Mid Sequence
+- [Judith](https://lordofthemysteries.fandom.com/wiki/Judith) — Demoness, Red Priest · Angel
+- [Julie](https://lordofthemysteries.fandom.com/wiki/Julie) — Demoness · Mid Sequence
+- [Julien Bello](https://lordofthemysteries.fandom.com/wiki/Julien_Bello) — Paragon · Low Sequence
+- [Jurgen Cooper](https://lordofthemysteries.fandom.com/wiki/Jurgen_Cooper) — Ordinary People
+- [Jörg](https://lordofthemysteries.fandom.com/wiki/J%C3%B6rg) — Black Emperor · Mid Sequence
+
+## K
+- [Kalat](https://lordofthemysteries.fandom.com/wiki/Kalat) — Unknown · Mid Sequence
+- [Kalvetua](https://lordofthemysteries.fandom.com/wiki/Kalvetua) — Tyrant · Saint
+- [Kapusky Reid](https://lordofthemysteries.fandom.com/wiki/Kapusky_Reid) — Ordinary People
+- [Kaslana](https://lordofthemysteries.fandom.com/wiki/Kaslana) — Justiciar
+- [Kaspars Kalinin](https://lordofthemysteries.fandom.com/wiki/Kaspars_Kalinin) — Ordinary People
+- [Katarina Pelle](https://lordofthemysteries.fandom.com/wiki/Katarina_Pelle) — Demoness · Saint
+- [Katy](https://lordofthemysteries.fandom.com/wiki/Katy) — Justiciar · Mid Sequence
+- [Kenley White](https://lordofthemysteries.fandom.com/wiki/Kenley_White) — Darkness · Low Sequence
+- [Khazix](https://lordofthemysteries.fandom.com/wiki/Khazix) — Ordinary People
+- [Kircheis](https://lordofthemysteries.fandom.com/wiki/Kircheis) — Abyss · Mid Sequence
+- [Kisma](https://lordofthemysteries.fandom.com/wiki/Kisma) — Hanged Man · Saint
+- [Klarman](https://lordofthemysteries.fandom.com/wiki/Klarman) — Moon · Saint
+- [Kmerolo](https://lordofthemysteries.fandom.com/wiki/Kmerolo) — Hermit · Saint
+- [Knowledge Dragon](https://lordofthemysteries.fandom.com/wiki/Knowledge_Dragon) — White Tower · Angel
+- [Kolobo](https://lordofthemysteries.fandom.com/wiki/Kolobo) — Wheel of Fortune · Low Sequence
+- [Kotar](https://lordofthemysteries.fandom.com/wiki/Kotar) — Darkness, Fool · Angel
+- [Krismona](https://lordofthemysteries.fandom.com/wiki/Krismona) — Demoness · Angel
+- [Kuthumi](https://lordofthemysteries.fandom.com/wiki/Kuthumi)
+
+## L
+- [La Nou Bruch](https://lordofthemysteries.fandom.com/wiki/La_Nou_Bruch) — Moon · Mid Sequence
+- [Lady Moon](https://lordofthemysteries.fandom.com/wiki/Lady_Moon) — Chaos Primogenitor · Saint
+- [Lanevus](https://lordofthemysteries.fandom.com/wiki/Lanevus) — Error · Low Sequence
+- [Lardero](https://lordofthemysteries.fandom.com/wiki/Lardero) — Ordinary People
+- [Larrion](https://lordofthemysteries.fandom.com/wiki/Larrion) — Twilight Giant · Angel
+- [Lawrence Nord](https://lordofthemysteries.fandom.com/wiki/Lawrence_Nord) — Door · Mid Sequence
+- [Leah Bellot](https://lordofthemysteries.fandom.com/wiki/Leah_Bellot) — Fool · Mid Sequence
+- [Legere](https://lordofthemysteries.fandom.com/wiki/Legere) — Twilight Giant · Mid Sequence
+- [Leomaster](https://lordofthemysteries.fandom.com/wiki/Leomaster) — Hanged Man · Saint
+- [Leon](https://lordofthemysteries.fandom.com/wiki/Leon) — Hermit · Mid Sequence
+- [Leonard Mitchell](https://lordofthemysteries.fandom.com/wiki/Leonard_Mitchell) — Darkness · Angel
+- [Leppard](https://lordofthemysteries.fandom.com/wiki/Leppard) — Ordinary People
+- [Leticia Dolera](https://lordofthemysteries.fandom.com/wiki/Leticia_Dolera) — Hermit · Mid Sequence
+- [Lewis Wien](https://lordofthemysteries.fandom.com/wiki/Lewis_Wien) — Door · Mid Sequence
+- [Lez](https://lordofthemysteries.fandom.com/wiki/Lez) — Tail-Devourer · Mid Sequence
+- [Liaval](https://lordofthemysteries.fandom.com/wiki/Liaval) — Twilight Giant · Mid Sequence
+- [Lightning Priest](https://lordofthemysteries.fandom.com/wiki/Lightning_Priest) — Red Priest · Saint
+- [Lius](https://lordofthemysteries.fandom.com/wiki/Lius) — Death · Angel
+- [Livalie](https://lordofthemysteries.fandom.com/wiki/Livalie)
+- [Loban](https://lordofthemysteries.fandom.com/wiki/Loban) — Unknown
+- [Lockhart Siakam](https://lordofthemysteries.fandom.com/wiki/Lockhart_Siakam) — Black Emperor · Mid Sequence
+- [Logan](https://lordofthemysteries.fandom.com/wiki/Logan) — Ordinary People
+- [Loki](https://lordofthemysteries.fandom.com/wiki/Loki) — Fool · Mid Sequence
+- [Lorotta](https://lordofthemysteries.fandom.com/wiki/Lorotta) — Death · Low Sequence
+- [Louis Gustav](https://lordofthemysteries.fandom.com/wiki/Louis_Gustav) — Unknown · Saint
+- [Louis Lund](https://lordofthemysteries.fandom.com/wiki/Louis_Lund) — Chaos Primogenitor · Low Sequence
+- [Lovia Tiffany](https://lordofthemysteries.fandom.com/wiki/Lovia_Tiffany) — Hanged Man · Saint
+- [Luan](https://lordofthemysteries.fandom.com/wiki/Luan) — Black Emperor · Mid Sequence
+- [Lucca Brewster](https://lordofthemysteries.fandom.com/wiki/Lucca_Brewster) — White Tower · Saint
+- [Lucy Brook](https://lordofthemysteries.fandom.com/wiki/Lucy_Brook) — Ordinary People
+- [Ludwell](https://lordofthemysteries.fandom.com/wiki/Ludwell) — Death · Mid Sequence
+- [Ludwig Phil](https://lordofthemysteries.fandom.com/wiki/Ludwig_Phil) — Tail-Devourer · Angel
+- [Lugano Toscano](https://lordofthemysteries.fandom.com/wiki/Lugano_Toscano) — Mother · Mid Sequence
+- [Luke Sammer](https://lordofthemysteries.fandom.com/wiki/Luke_Sammer) — Ordinary People
+- [Luo Shan](https://lordofthemysteries.fandom.com/wiki/Luo_Shan) — Sublunary Eye · Mid Sequence
+- [Lutique](https://lordofthemysteries.fandom.com/wiki/Lutique) — Sun · Angel
+
+## M
+- [Ma'am Greed](https://lordofthemysteries.fandom.com/wiki/Ma'am_Greed) — Visionary · Saint
+- [Machinery Hivemind/List of Members](https://lordofthemysteries.fandom.com/wiki/Machinery_Hivemind/List_of_Members)
+- [Mad Lady](https://lordofthemysteries.fandom.com/wiki/Mad_Lady) — Door · Mid Sequence
+- [Mahmosi](https://lordofthemysteries.fandom.com/wiki/Mahmosi) — Chained · Saint
+- [Maipú Meyer](https://lordofthemysteries.fandom.com/wiki/Maip%C3%BA_Meyer) — Patriarch · Mid Sequence
+- [Mandated Punishers/List of Members](https://lordofthemysteries.fandom.com/wiki/Mandated_Punishers/List_of_Members)
+- [Margot](https://lordofthemysteries.fandom.com/wiki/Margot) — Red Priest · Low Sequence
+- [Marianne](https://lordofthemysteries.fandom.com/wiki/Marianne) — Darkness · Angel
+- [Maric](https://lordofthemysteries.fandom.com/wiki/Maric) — Chained · Mid Sequence
+- [Mary Schott](https://lordofthemysteries.fandom.com/wiki/Mary_Schott) — Ordinary People
+- [Mason](https://lordofthemysteries.fandom.com/wiki/Mason) — Twilight Giant · Low Sequence
+- [Mason Dere](https://lordofthemysteries.fandom.com/wiki/Mason_Dere) — Justiciar · Mid Sequence
+- [Master of the Shadow Cottage](https://lordofthemysteries.fandom.com/wiki/Master_of_the_Shadow_Cottage) — Abyss, Chained
+- [Maury Macht](https://lordofthemysteries.fandom.com/wiki/Maury_Macht) — Ordinary People
+- [Maveti](https://lordofthemysteries.fandom.com/wiki/Maveti) — Chained · Mid Sequence
+- [Maysanchez](https://lordofthemysteries.fandom.com/wiki/Maysanchez) — Death · Mid Sequence
+- [Medici](https://lordofthemysteries.fandom.com/wiki/Medici) — Red Priest
+- [Megose](https://lordofthemysteries.fandom.com/wiki/Megose) — Ordinary People
+- [Melissa Moretti](https://lordofthemysteries.fandom.com/wiki/Melissa_Moretti) — Paragon · Mid Sequence
+- [Meursault](https://lordofthemysteries.fandom.com/wiki/Meursault) — Red Priest · Low Sequence
+- [MI9/List of Members](https://lordofthemysteries.fandom.com/wiki/MI9/List_of_Members)
+- [Michel](https://lordofthemysteries.fandom.com/wiki/Michel) — Ordinary People
+- [Mike Joseph](https://lordofthemysteries.fandom.com/wiki/Mike_Joseph) — Ordinary People
+- [Millet](https://lordofthemysteries.fandom.com/wiki/Millet) — Tyrant · Mid Sequence
+- [Millet Carter](https://lordofthemysteries.fandom.com/wiki/Millet_Carter) — Ordinary People
+- [Mirror Roselle Gustav](https://lordofthemysteries.fandom.com/wiki/Mirror_Roselle_Gustav) — Hermit, Paragon · Angel
+- [Miss Sloth](https://lordofthemysteries.fandom.com/wiki/Miss_Sloth) — Visionary · Saint
+- [Mistral](https://lordofthemysteries.fandom.com/wiki/Mistral) — Moon · Saint
+- [Mithor King](https://lordofthemysteries.fandom.com/wiki/Mithor_King) — Black Emperor · Mid Sequence
+- [Mobet Zoroast](https://lordofthemysteries.fandom.com/wiki/Mobet_Zoroast) — Error · Mid Sequence
+- [Mocoxidos](https://lordofthemysteries.fandom.com/wiki/Mocoxidos) — Second Law · Saint
+- [Monette](https://lordofthemysteries.fandom.com/wiki/Monette) — Error
+- [Montserrat](https://lordofthemysteries.fandom.com/wiki/Montserrat) — Chaos Primogenitor, Moon, Mother · Mid Sequence
+- [Montsouris Ghost](https://lordofthemysteries.fandom.com/wiki/Montsouris_Ghost)
+- [Moran Avigny](https://lordofthemysteries.fandom.com/wiki/Moran_Avigny) — Justiciar · Mid Sequence
+- [Mother of the Sky](https://lordofthemysteries.fandom.com/wiki/Mother_of_the_Sky) — Darkness · Angel
+- [Mr. A](https://lordofthemysteries.fandom.com/wiki/Mr._A) — Hanged Man · Mid Sequence
+- [Mr. Envy](https://lordofthemysteries.fandom.com/wiki/Mr._Envy) — Visionary · Saint
+- [Mr. Franky](https://lordofthemysteries.fandom.com/wiki/Mr._Franky) — Ordinary People
+- [Mr. Gluttony](https://lordofthemysteries.fandom.com/wiki/Mr._Gluttony) — Visionary · Saint
+- [Mr. Gravia](https://lordofthemysteries.fandom.com/wiki/Mr._Gravia) — Ordinary People
+- [Mr. Harry](https://lordofthemysteries.fandom.com/wiki/Mr._Harry) — Visionary · Low Sequence
+- [Mr. K](https://lordofthemysteries.fandom.com/wiki/Mr._K) — Hanged Man · Mid Sequence
+- [Mr. Lust](https://lordofthemysteries.fandom.com/wiki/Mr._Lust) — Visionary · Saint
+- [Mr. Z](https://lordofthemysteries.fandom.com/wiki/Mr._Z) — Hanged Man · Mid Sequence
+- [Murskogan](https://lordofthemysteries.fandom.com/wiki/Murskogan) — Twilight Giant · Saint
+
+## N
+- [Naboredisley](https://lordofthemysteries.fandom.com/wiki/Naboredisley) — Abyss, Chained · Angel
+- [Naroka](https://lordofthemysteries.fandom.com/wiki/Naroka) — Ordinary People
+- [Nast Solomon](https://lordofthemysteries.fandom.com/wiki/Nast_Solomon) — Black Emperor · Saint
+- [Naya](https://lordofthemysteries.fandom.com/wiki/Naya) — Ordinary People
+- [Neelu Raymond](https://lordofthemysteries.fandom.com/wiki/Neelu_Raymond) — Ordinary People
+- [Nibbs Odora](https://lordofthemysteries.fandom.com/wiki/Nibbs_Odora) — Moon · Saint
+- [Niceea](https://lordofthemysteries.fandom.com/wiki/Niceea) — Demoness · Mid Sequence
+- [Night Priest](https://lordofthemysteries.fandom.com/wiki/Night_Priest) — Justiciar · Saint
+- [Nighthawks/List of Members](https://lordofthemysteries.fandom.com/wiki/Nighthawks/List_of_Members)
+- [Nikila](https://lordofthemysteries.fandom.com/wiki/Nikila) — Hermit · Mid Sequence
+- [Nim](https://lordofthemysteries.fandom.com/wiki/Nim) — Darkness · Saint
+- [Nina](https://lordofthemysteries.fandom.com/wiki/Nina) — Tyrant · Mid Sequence
+- [Noelia](https://lordofthemysteries.fandom.com/wiki/Noelia) — Justiciar · Mid Sequence
+- [Nolfi](https://lordofthemysteries.fandom.com/wiki/Nolfi) — Condenser · Low Sequence
+- [Norma](https://lordofthemysteries.fandom.com/wiki/Norma) — Ordinary People
+
+## O
+- [Ohayes](https://lordofthemysteries.fandom.com/wiki/Ohayes) — Hermit · Saint
+- [Ol' Keaton](https://lordofthemysteries.fandom.com/wiki/Ol'_Keaton) — Ordinary People
+- [Old Kohler](https://lordofthemysteries.fandom.com/wiki/Old_Kohler) — Ordinary People
+- [Old Neil](https://lordofthemysteries.fandom.com/wiki/Old_Neil) — Hermit · Low Sequence
+- [Olmer](https://lordofthemysteries.fandom.com/wiki/Olmer) — Moon · Angel
+- [Olson](https://lordofthemysteries.fandom.com/wiki/Olson) — Red Priest · Mid Sequence
+- [Omebella](https://lordofthemysteries.fandom.com/wiki/Omebella) — Mother · Angel
+- [Orella Eggers](https://lordofthemysteries.fandom.com/wiki/Orella_Eggers) — Unknown
+- [Orianna](https://lordofthemysteries.fandom.com/wiki/Orianna) — Ordinary People
+- [Orpheus](https://lordofthemysteries.fandom.com/wiki/Orpheus) — Sun · Mid Sequence
+- [Osta Trul](https://lordofthemysteries.fandom.com/wiki/Osta_Trul) — Hanged Man · Low Sequence
+- [Ottolov](https://lordofthemysteries.fandom.com/wiki/Ottolov) — Hermit · Mid Sequence
+- [Ouroboros](https://lordofthemysteries.fandom.com/wiki/Ouroboros) — Wheel of Fortune
+- [Oxyto](https://lordofthemysteries.fandom.com/wiki/Oxyto) — Chaos Primogenitor, Moon · Saint
+- [Ozil](https://lordofthemysteries.fandom.com/wiki/Ozil) — Twilight Giant · Low Sequence
+
+## P
+- [Pacheco Dwayne](https://lordofthemysteries.fandom.com/wiki/Pacheco_Dwayne) — Black Emperor · Mid Sequence
+- [Palenque Taciblius](https://lordofthemysteries.fandom.com/wiki/Palenque_Taciblius) — Unknown · Saint
+- [Pallas Negan](https://lordofthemysteries.fandom.com/wiki/Pallas_Negan) — Justiciar · Mid Sequence
+- [Pallez Zoroast](https://lordofthemysteries.fandom.com/wiki/Pallez_Zoroast) — Error · Angel
+- [Panatiya](https://lordofthemysteries.fandom.com/wiki/Panatiya) — Demoness · Saint
+- [Parker](https://lordofthemysteries.fandom.com/wiki/Parker) — Justiciar · Low Sequence
+- [Parvi](https://lordofthemysteries.fandom.com/wiki/Parvi) — Ordinary People
+- [Pasha](https://lordofthemysteries.fandom.com/wiki/Pasha) — Red Priest · Low Sequence
+- [Patrick Bryan](https://lordofthemysteries.fandom.com/wiki/Patrick_Bryan) — Death · Saint
+- [Patrol Team/List of Members](https://lordofthemysteries.fandom.com/wiki/Patrol_Team/List_of_Members)
+- [Pauli Derlau](https://lordofthemysteries.fandom.com/wiki/Pauli_Derlau) — Visionary · Saint
+- [Paulina](https://lordofthemysteries.fandom.com/wiki/Paulina) — Eternal Aeon · Mid Sequence
+- [Peacock](https://lordofthemysteries.fandom.com/wiki/Peacock) — Black Emperor · Saint
+- [Periodic Table](https://lordofthemysteries.fandom.com/wiki/Periodic_Table) — Hermit · Mid Sequence
+- [Perle](https://lordofthemysteries.fandom.com/wiki/Perle) — Chaos Mist · Saint
+- [Phil](https://lordofthemysteries.fandom.com/wiki/Phil) — Error · Low Sequence
+- [Philip](https://lordofthemysteries.fandom.com/wiki/Philip) — Eternal Edict, Red Priest · Mid Sequence
+- [Philip (Flying Bird)](https://lordofthemysteries.fandom.com/wiki/Philip_(Flying_Bird)) — Unknown
+- [Pierre Berry](https://lordofthemysteries.fandom.com/wiki/Pierre_Berry) — Eternal Aeon · Mid Sequence
+- [Plessy Descartes](https://lordofthemysteries.fandom.com/wiki/Plessy_Descartes) — Unknown · Saint
+- [Pons Bénet](https://lordofthemysteries.fandom.com/wiki/Pons_B%C3%A9net) — Eternal Aeon · Low Sequence
+- [Portland Moment](https://lordofthemysteries.fandom.com/wiki/Portland_Moment) — Paragon · Mid Sequence
+- [Poufer Sauron](https://lordofthemysteries.fandom.com/wiki/Poufer_Sauron) — Red Priest · Mid Sequence
+- [Prinpino](https://lordofthemysteries.fandom.com/wiki/Prinpino) — Chaos Primogenitor, Moon, Mother · Mid Sequence
+- [Professor](https://lordofthemysteries.fandom.com/wiki/Professor) — Hermit · Mid Sequence
+- [Prototype](https://lordofthemysteries.fandom.com/wiki/Prototype) — Hermit · Mid Sequence
+- [Pualis de Roquefort](https://lordofthemysteries.fandom.com/wiki/Pualis_de_Roquefort) — Chaos Primogenitor, Moon · Angel
+
+## Q
+- [Qilangos](https://lordofthemysteries.fandom.com/wiki/Qilangos) — Tyrant · Mid Sequence
+- [Qonas Kilgor](https://lordofthemysteries.fandom.com/wiki/Qonas_Kilgor) — Black Emperor · Saint
+- [Quentin Cohen](https://lordofthemysteries.fandom.com/wiki/Quentin_Cohen) — Ordinary People
+
+## R
+- [Rafter Pound](https://lordofthemysteries.fandom.com/wiki/Rafter_Pound) — Black Emperor · Low Sequence
+- [Ralph](https://lordofthemysteries.fandom.com/wiki/Ralph)
+- [Randall Valentinus](https://lordofthemysteries.fandom.com/wiki/Randall_Valentinus) — Tyrant · Saint
+- [Ray Bieber](https://lordofthemysteries.fandom.com/wiki/Ray_Bieber) — Ordinary People
+- [Reaza](https://lordofthemysteries.fandom.com/wiki/Reaza) — Death · Mid Sequence
+- [Rebach](https://lordofthemysteries.fandom.com/wiki/Rebach) — Ordinary People
+- [Regence](https://lordofthemysteries.fandom.com/wiki/Regence)
+- [Reimund Greg](https://lordofthemysteries.fandom.com/wiki/Reimund_Greg) — Ordinary People
+- [Reinette Tinekerr](https://lordofthemysteries.fandom.com/wiki/Reinette_Tinekerr) — Chained · Angel
+- [Rentas](https://lordofthemysteries.fandom.com/wiki/Rentas) — Patriarch · Mid Sequence
+- [Retia Austin](https://lordofthemysteries.fandom.com/wiki/Retia_Austin) — Hermit · Angel
+- [Rhea](https://lordofthemysteries.fandom.com/wiki/Rhea) — Tyrant · Low Sequence
+- [Ricciardo](https://lordofthemysteries.fandom.com/wiki/Ricciardo) — Wheel of Fortune · Saint
+- [Richardson](https://lordofthemysteries.fandom.com/wiki/Richardson) — Ordinary People
+- [Rio Derecha](https://lordofthemysteries.fandom.com/wiki/Rio_Derecha) — Ordinary People
+- [Robert](https://lordofthemysteries.fandom.com/wiki/Robert) — Death · Mid Sequence
+- [Roger](https://lordofthemysteries.fandom.com/wiki/Roger) — Chaos Primogenitor · Mid Sequence
+- [Roland](https://lordofthemysteries.fandom.com/wiki/Roland) — Mother · Angel
+- [Rosago](https://lordofthemysteries.fandom.com/wiki/Rosago) — Fool · Mid Sequence
+- [Roy](https://lordofthemysteries.fandom.com/wiki/Roy) — Twilight Giant · Low Sequence
+- [Roy King](https://lordofthemysteries.fandom.com/wiki/Roy_King) — Wheel of Fortune · Mid Sequence
+- [Royale Reideen](https://lordofthemysteries.fandom.com/wiki/Royale_Reideen) — Darkness · Low Sequence
+- [Rozanne](https://lordofthemysteries.fandom.com/wiki/Rozanne) — Ordinary People
+- [Ruhr](https://lordofthemysteries.fandom.com/wiki/Ruhr) — Ordinary People
+- [Rus Báthory](https://lordofthemysteries.fandom.com/wiki/Rus_B%C3%A1thory) — Moon · Mid Sequence
+- [Ryan Vitia](https://lordofthemysteries.fandom.com/wiki/Ryan_Vitia) — Twilight Giant · Mid Sequence
+
+## S
+- [Sage](https://lordofthemysteries.fandom.com/wiki/Sage) — Sublunary Eye · Saint
+- [Saint Germain](https://lordofthemysteries.fandom.com/wiki/Saint_Germain)
+- [Sallent Empaya](https://lordofthemysteries.fandom.com/wiki/Sallent_Empaya) — Ordinary People
+- [Sanguines/List of Members](https://lordofthemysteries.fandom.com/wiki/Sanguines/List_of_Members)
+- [Sasrir](https://lordofthemysteries.fandom.com/wiki/Sasrir) — Hanged Man
+- [Sathipo Eir](https://lordofthemysteries.fandom.com/wiki/Sathipo_Eir) — Second Law · Saint
+- [Sauron](https://lordofthemysteries.fandom.com/wiki/Sauron) — Red Priest · Angel
+- [Sauron-Einhorn-Medici](https://lordofthemysteries.fandom.com/wiki/Sauron-Einhorn-Medici) — Red Priest · Angel
+- [Savigny Solomon](https://lordofthemysteries.fandom.com/wiki/Savigny_Solomon) — Black Emperor · Saint
+- [Seeka Tron](https://lordofthemysteries.fandom.com/wiki/Seeka_Tron) — Darkness · Low Sequence
+- [Seids](https://lordofthemysteries.fandom.com/wiki/Seids) — Hermit · Saint
+- [Selena](https://lordofthemysteries.fandom.com/wiki/Selena) — Darkness · Saint
+- [Selena Wood](https://lordofthemysteries.fandom.com/wiki/Selena_Wood) — Ordinary People
+- [Senor](https://lordofthemysteries.fandom.com/wiki/Senor) — Chained · Mid Sequence
+- [Serapis](https://lordofthemysteries.fandom.com/wiki/Serapis)
+- [Shadow Demon King](https://lordofthemysteries.fandom.com/wiki/Shadow_Demon_King) — Abyss, Hanged Man · Angel
+- [Shadow of Death](https://lordofthemysteries.fandom.com/wiki/Shadow_of_Death) — Black Emperor, Death · Angel
+- [Shanks](https://lordofthemysteries.fandom.com/wiki/Shanks) — Chained · Saint
+- [Sharon](https://lordofthemysteries.fandom.com/wiki/Sharon) — Demoness · Mid Sequence
+- [Sharron](https://lordofthemysteries.fandom.com/wiki/Sharron) — Chained · Angel
+- [Shermane](https://lordofthemysteries.fandom.com/wiki/Shermane) — Demoness · Mid Sequence
+- [Sia Palenque Eggers](https://lordofthemysteries.fandom.com/wiki/Sia_Palenque_Eggers) — Death · Angel
+- [Siatas](https://lordofthemysteries.fandom.com/wiki/Siatas) — Tyrant · Mid Sequence
+- [Sigurd](https://lordofthemysteries.fandom.com/wiki/Sigurd) — Unknown
+- [Simon](https://lordofthemysteries.fandom.com/wiki/Simon) — Twilight Giant · Low Sequence
+- [Sirius Arapis](https://lordofthemysteries.fandom.com/wiki/Sirius_Arapis) — Hanged Man · Low Sequence
+- [Smine](https://lordofthemysteries.fandom.com/wiki/Smine)
+- [Snarner Einhorn](https://lordofthemysteries.fandom.com/wiki/Snarner_Einhorn) — Red Priest · Angel
+- [Snowman](https://lordofthemysteries.fandom.com/wiki/Snowman) — Sun · Mid Sequence
+- [Soest](https://lordofthemysteries.fandom.com/wiki/Soest) — Darkness · Mid Sequence
+- [Someone](https://lordofthemysteries.fandom.com/wiki/Someone) — Error · Mid Sequence
+- [Sow](https://lordofthemysteries.fandom.com/wiki/Sow) — Twilight Giant · Low Sequence
+- [Squall](https://lordofthemysteries.fandom.com/wiki/Squall) — Abyss · Mid Sequence
+- [Stelyn Sammer](https://lordofthemysteries.fandom.com/wiki/Stelyn_Sammer) — Ordinary People
+- [Steph](https://lordofthemysteries.fandom.com/wiki/Steph) — Hanged Man · Angel
+- [Stephen Hampres](https://lordofthemysteries.fandom.com/wiki/Stephen_Hampres) — Visionary · Low Sequence
+- [Steve](https://lordofthemysteries.fandom.com/wiki/Steve) — Chained · Mid Sequence
+- [Stonemason](https://lordofthemysteries.fandom.com/wiki/Stonemason) — Paragon · Mid Sequence
+- [Stratford](https://lordofthemysteries.fandom.com/wiki/Stratford) — Justiciar · Mid Sequence
+- [Suah](https://lordofthemysteries.fandom.com/wiki/Suah) — Chained · Angel
+- [Suited Clown](https://lordofthemysteries.fandom.com/wiki/Suited_Clown) — Fool · Mid Sequence
+- [Susanna Matisse](https://lordofthemysteries.fandom.com/wiki/Susanna_Matisse) — Patriarch · Mid Sequence
+- [Susie](https://lordofthemysteries.fandom.com/wiki/Susie) — Visionary · Saint
+- [Swain](https://lordofthemysteries.fandom.com/wiki/Swain) — Tyrant · Low Sequence
+- [Sybil Berry](https://lordofthemysteries.fandom.com/wiki/Sybil_Berry) — Eternal Aeon · Mid Sequence
+- [Syndras](https://lordofthemysteries.fandom.com/wiki/Syndras) — Ordinary People
+- [Séraphine](https://lordofthemysteries.fandom.com/wiki/S%C3%A9raphine) — Ordinary People
+
+## T
+- [Talim Dumont](https://lordofthemysteries.fandom.com/wiki/Talim_Dumont) — Ordinary People
+- [Tamara](https://lordofthemysteries.fandom.com/wiki/Tamara) — Justiciar · Angel
+- [Tanko](https://lordofthemysteries.fandom.com/wiki/Tanko) — Mother · Low Sequence
+- [Tarot Club/List of Members](https://lordofthemysteries.fandom.com/wiki/Tarot_Club/List_of_Members)
+- [Teno Eggers](https://lordofthemysteries.fandom.com/wiki/Teno_Eggers) — Death
+- [Termiboros](https://lordofthemysteries.fandom.com/wiki/Termiboros) — Eternal Aeon · Angel
+- [Teslian](https://lordofthemysteries.fandom.com/wiki/Teslian)
+- [Tirié](https://lordofthemysteries.fandom.com/wiki/Tiri%C3%A9) — Chained · Angel
+- [Tissavica](https://lordofthemysteries.fandom.com/wiki/Tissavica) — Demoness · Angel
+- [Tony Twain](https://lordofthemysteries.fandom.com/wiki/Tony_Twain) — Red Priest · Saint
+- [Topsy](https://lordofthemysteries.fandom.com/wiki/Topsy) — Tail-Devourer · Saint
+- [Torriope](https://lordofthemysteries.fandom.com/wiki/Torriope) — Hermit · Angel
+- [Tracey](https://lordofthemysteries.fandom.com/wiki/Tracey) — Ordinary People
+- [Tracy](https://lordofthemysteries.fandom.com/wiki/Tracy) — Demoness · Saint
+- [Travis Everett](https://lordofthemysteries.fandom.com/wiki/Travis_Everett)
+- [Trissy](https://lordofthemysteries.fandom.com/wiki/Trissy) — Demoness · Saint
+- [Tutanssess II](https://lordofthemysteries.fandom.com/wiki/Tutanssess_II) — Chained · Saint
+- [Tybalt Jacques](https://lordofthemysteries.fandom.com/wiki/Tybalt_Jacques) — Second Law · Low Sequence
+- [Tyre](https://lordofthemysteries.fandom.com/wiki/Tyre) — Chained · Mid Sequence
+
+## U
+- [Uddel](https://lordofthemysteries.fandom.com/wiki/Uddel) — Twilight Giant · Mid Sequence
+- [Ukfa Connerchris](https://lordofthemysteries.fandom.com/wiki/Ukfa_Connerchris) — Mother · Mid Sequence
+- [Ulika](https://lordofthemysteries.fandom.com/wiki/Ulika) — Death · Mid Sequence
+- [Ultraman](https://lordofthemysteries.fandom.com/wiki/Ultraman) — Condenser, Sun · Mid Sequence
+- [Ulyssan](https://lordofthemysteries.fandom.com/wiki/Ulyssan) — Saint
+- [Underworld Daoist](https://lordofthemysteries.fandom.com/wiki/Underworld_Daoist) — Darkness, Death, Twilight Giant
+- [Urdi Branch](https://lordofthemysteries.fandom.com/wiki/Urdi_Branch) — Ordinary People
+- [Utravsky](https://lordofthemysteries.fandom.com/wiki/Utravsky) — Twilight Giant · Mid Sequence
+
+## V
+- [Valentine de Lacourt](https://lordofthemysteries.fandom.com/wiki/Valentine_de_Lacourt) — Sun · Mid Sequence
+- [Valer](https://lordofthemysteries.fandom.com/wiki/Valer) — Twilight Giant · Mid Sequence
+- [Venithan](https://lordofthemysteries.fandom.com/wiki/Venithan)
+- [Verdu Garcia](https://lordofthemysteries.fandom.com/wiki/Verdu_Garcia) — Door · Mid Sequence
+- [Vermonda Sauron](https://lordofthemysteries.fandom.com/wiki/Vermonda_Sauron) — Red Priest · Angel
+- [Vernal Fnarr](https://lordofthemysteries.fandom.com/wiki/Vernal_Fnarr) — Ordinary People
+- [Viève](https://lordofthemysteries.fandom.com/wiki/Vi%C3%A8ve) — Sun · Angel
+- [Void Archdemon](https://lordofthemysteries.fandom.com/wiki/Void_Archdemon) — Abyss, Door · Angel
+- [Voisin Sanson](https://lordofthemysteries.fandom.com/wiki/Voisin_Sanson) — Eternal Aeon · Saint
+
+## W
+- [Waite Chirmont](https://lordofthemysteries.fandom.com/wiki/Waite_Chirmont) — Twilight Giant · Angel
+- [Walter](https://lordofthemysteries.fandom.com/wiki/Walter) — Ordinary People
+- [Wanak](https://lordofthemysteries.fandom.com/wiki/Wanak) — Red Priest · Saint
+- [Waymandy](https://lordofthemysteries.fandom.com/wiki/Waymandy) — Moon · Mid Sequence
+- [Weber](https://lordofthemysteries.fandom.com/wiki/Weber) — Low Sequence
+- [Weimer](https://lordofthemysteries.fandom.com/wiki/Weimer) — Ordinary People
+- [Welch McGovern](https://lordofthemysteries.fandom.com/wiki/Welch_McGovern) — Ordinary People
+- [Wendel](https://lordofthemysteries.fandom.com/wiki/Wendel) — Justiciar · Mid Sequence
+- [Wendy Smyrin](https://lordofthemysteries.fandom.com/wiki/Wendy_Smyrin) — Ordinary People
+- [White Paper](https://lordofthemysteries.fandom.com/wiki/White_Paper)
+- [Will Auceptin](https://lordofthemysteries.fandom.com/wiki/Will_Auceptin) — Wheel of Fortune · Angel
+- [William Augustus I](https://lordofthemysteries.fandom.com/wiki/William_Augustus_I) — Justiciar · Angel
+- [William Augustus VI](https://lordofthemysteries.fandom.com/wiki/William_Augustus_VI)
+- [William Sikes](https://lordofthemysteries.fandom.com/wiki/William_Sikes) — Unknown · Mid Sequence
+- [Williams](https://lordofthemysteries.fandom.com/wiki/Williams) — Ordinary People
+- [Wilson](https://lordofthemysteries.fandom.com/wiki/Wilson) — Chaos Primogenitor · Low Sequence
+- [Windsor Behring](https://lordofthemysteries.fandom.com/wiki/Windsor_Behring) — Moon · Mid Sequence
+- [Worms](https://lordofthemysteries.fandom.com/wiki/Worms) — Error · Low Sequence
+- [Wright](https://lordofthemysteries.fandom.com/wiki/Wright) — Ordinary People
+
+## X
+- [Xio Derecha](https://lordofthemysteries.fandom.com/wiki/Xio_Derecha) — Justiciar · Angel
+
+## Y
+- [Yalenna](https://lordofthemysteries.fandom.com/wiki/Yalenna) — Demoness, Red Priest · Saint
+
+## Z
+- [Zaratul](https://lordofthemysteries.fandom.com/wiki/Zaratul) — Fool · Angel
+- [Zaratul Senior](https://lordofthemysteries.fandom.com/wiki/Zaratul_Senior) — Fool · Angel
+- [Zatwen](https://lordofthemysteries.fandom.com/wiki/Zatwen) — Chained · Saint
+- [Zedus](https://lordofthemysteries.fandom.com/wiki/Zedus) — Moon · Angel
+- [Zhou Mingrui](https://lordofthemysteries.fandom.com/wiki/Zhou_Mingrui)
+- [Zoroast](https://lordofthemysteries.fandom.com/wiki/Zoroast) — Error · Angel
